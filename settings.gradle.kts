@@ -17,4 +17,5 @@ dependencyResolutionManagement {
 rootProject.name = "9_Microservice"
 
 include(":aggregate")
+include(":models")
 include(":utils")

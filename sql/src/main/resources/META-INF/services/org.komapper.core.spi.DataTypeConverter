@@ -1,0 +1,3 @@
+com.medilabosolutions.utils.converters.KomapperArgon2Converter
+com.medilabosolutions.utils.converters.KomapperPhoneNumberConverter
+com.medilabosolutions.utils.converters.KomapperUuidConverter

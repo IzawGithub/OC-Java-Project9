@@ -8,6 +8,10 @@ dependencies {
 
     api(libs.bundles.kotlinxEcosystem)
 
+    // -- Argon2 --
+
+    implementation(libs.bouncyCastle)
+
     // -- Functional programming --
 
     api(libs.kotlinResult)

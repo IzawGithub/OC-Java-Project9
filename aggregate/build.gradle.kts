@@ -4,5 +4,6 @@ plugins {
 }
 
 dependencies {
+    implementation(project(":models"))
     implementation(project(":utils"))
 }

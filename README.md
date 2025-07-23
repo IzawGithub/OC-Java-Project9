@@ -117,6 +117,9 @@ are.
 
 ### Module specific
 
+- [Models](./models/README.md)
+  - [Coverage](./models/README.md#coverage)
+  - [Report](./models/README.md#report)
 - [Utils](./utils/README.md)
   - [Coverage](./utils/README.md#coverage)
   - [Report](./utils/README.md#report)

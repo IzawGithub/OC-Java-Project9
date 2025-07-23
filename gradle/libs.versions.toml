@@ -1,0 +1,63 @@
+# Version catalog is a central place for you to declare and version dependencies
+# https://docs.gradle.org/current/userguide/platforms.html#sub:version-catalog
+# https://docs.gradle.org/current/userguide/platforms.html#sub::toml-dependencies-format
+
+[versions]
+kotlin = "2.2.0"
+
+# -- Custom --
+
+coroutines = "1.10.2"
+koTest = "5.9.1"
+
+[libraries]
+kotlinReflection = { module = "org.jetbrains.kotlin:kotlin-reflect", version.ref = "kotlin" }
+
+# -- KotlinX --
+
+kotlinxDatetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version = "0.6.2" }
+kotlinxSerialization = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version = "1.8.1" }
+
+kotlinxCoroutinesCore = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
+kotlinxCoroutinesReactive = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-reactive", version.ref = "coroutines" }
+kotlinxCoroutinesReactor = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-reactor", version.ref = "coroutines" }
+
+# -- Argon2 --
+
+bouncyCastle = { module = "org.bouncycastle:bcprov-jdk18on", version = "1.78.1" }
+
+# -- Functional programming --
+
+kotlinResult = { module = "com.michael-bull.kotlin-result:kotlin-result", version = "2.0.1" }
+
+# -- Logging --
+
+log4j = { module = "org.apache.logging.log4j:log4j-api-kotlin", version = "1.5.0" }
+log4jTest = { module = "org.apache.logging.log4j:log4j-core-test", version = "2.24.3" }
+
+# -- Testing --
+
+selfie = { module = "com.diffplug.selfie:selfie-runner-junit5", version = "2.5.3" }
+
+## -- KoTest --
+
+koTestRunner = { module = "io.kotest:kotest-runner-junit5", version.ref = "koTest" }
+koTestData = { module = "io.kotest:kotest-framework-datatest", version.ref = "koTest" }
+koTestProperty = { module = "io.kotest:kotest-property", version.ref = "koTest" }
+koTestPropertyArbs = { module = "io.kotest.extensions:kotest-property-arbs", version = "2.1.2" }
+
+# Libraries can be bundled together for easier import
+[bundles]
+kotlinxCoroutines = [
+    "kotlinxCoroutinesCore",
+    "kotlinxCoroutinesReactive",
+    "kotlinxCoroutinesReactor",
+]
+kotlinxEcosystem = ["kotlinxDatetime", "kotlinxSerialization", "kotlinxCoroutinesCore"]
+
+koTest = ["koTestRunner", "koTestData", "koTestProperty", "koTestPropertyArbs"]
+
+[plugins]
+jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+spotless = { id = "com.diffplug.spotless", version = "7.2.1" }

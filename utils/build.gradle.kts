@@ -8,6 +8,10 @@ dependencies {
 
     api(libs.bundles.kotlinxEcosystem)
 
+    // -- Functional programming --
+
+    api(libs.kotlinResult)
+
     // -- Logging --
 
     api(libs.log4j)

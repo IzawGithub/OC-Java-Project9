@@ -116,3 +116,7 @@ are.
 ![Report](./assets/Report.png)
 
 ### Module specific
+
+- [Utils](./utils/README.md)
+  - [Coverage](./utils/README.md#coverage)
+  - [Report](./utils/README.md#report)

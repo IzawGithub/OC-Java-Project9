@@ -10,3 +10,10 @@ and keep things [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
 
 ## Testing
 
+### Coverage
+
+![Coverage](./assets/Coverage.png)
+
+### Report
+
+![Report](./assets/Report.png)

@@ -29,6 +29,9 @@ services:
         ports:
             - "8443:8443"
         entrypoint: "./gradlew :gateway:bootRun --no-daemon"
+    service-symptom:
+        image: "kotlin-service"
+        entrypoint: "./gradlew :symptom:bootRun --no-daemon"
     service-user:
         image: "kotlin-service"
         entrypoint: "./gradlew :sql:bootRun --no-daemon"

@@ -1,0 +1,7 @@
+package com.medilabosolutions
+
+import org.springframework.boot.autoconfigure.SpringBootApplication
+import org.springframework.boot.context.properties.EnableConfigurationProperties
+
+@EnableConfigurationProperties @SpringBootApplication
+internal class Main

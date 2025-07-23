@@ -71,6 +71,16 @@ There is no need to have a service layer if repositories are secured in the
 first place.
 Adding a service class would only add boilerplate code, and [the best code is no code at all](https://blog.codinghorror.com/the-best-code-is-no-code-at-all/).
 
+## Testing
+
+### Coverage
+
+![Coverage](./assets/Coverage.png)
+
+### Report
+
+![Report](./assets/Report.png)
+
 [CRUD]: https://en.wikipedia.org/wiki/Create,_read,_update_and_delete
 [Code ConsultationController]: ./src/main/kotlin/com/medilabosolutions/controllers/ConsultationController.kt
 [Code UserController]: ./src/main/kotlin/com/medilabosolutions/controllers/UserController.kt

@@ -1,0 +1,27 @@
+[req]
+prompt = no
+distinguished_name = req_distinguished_name
+req_extensions     = req_ext
+x509_extensions    = v3_ca
+
+[req_distinguished_name]
+CN = localhost
+emailAddress = IzawGithub@pm.me
+
+[req_ext]
+subjectAltName = @alt_names
+
+[ v3_ca ]
+subjectAltName = @alt_names
+basicConstraints = CA:TRUE
+keyUsage = digitalSignature, keyCertSign, keyEncipherment
+extendedKeyUsage = serverAuth
+
+[alt_names]
+DNS.1 = service-auth
+DNS.2 = service-consultation
+DNS.3 = service-frontend
+DNS.4 = service-gateway
+DNS.5 = service-symptom
+DNS.6 = service-user
+DNS.7 = localhost

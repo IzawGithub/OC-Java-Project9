@@ -23,6 +23,7 @@ MediLabo Solutions enables the monitoring of patients to determine the risk and 
 
 - [PostgreSQL](https://www.postgresql.org)>=17.5: SQL database.
 - [SQLx](https://github.com/launchbadge/sqlx)>=0.8.6: Simple SQL migration.
+- [MongoDB](https://www.mongodb.com)>=8.0.12: NoSQL database.
 
 ### Backend
 

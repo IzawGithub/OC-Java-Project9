@@ -2,11 +2,14 @@ version: "3"
 name: "9_microservice"
 
 services:
-    service-gateway:
+    service-auth:
         image: "kotlin-service"
         build:
             context: "."
             dockerfile: "./docker/Dockerfile.service"
+        entrypoint: "./gradlew :auth:bootRun --no-daemon"
+    service-gateway:
+        image: "kotlin-service"
         ports:
             - "8443:8443"
         entrypoint: "./gradlew :gateway:bootRun --no-daemon"

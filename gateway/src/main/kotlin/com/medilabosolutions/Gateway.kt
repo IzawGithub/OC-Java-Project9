@@ -6,6 +6,7 @@ import org.springframework.boot.runApplication
 
 object ServiceHostname {
     const val AUTH = "service-auth"
+    const val CONSULTATION = "service-consultation"
     const val USER = "service-user"
 }
 

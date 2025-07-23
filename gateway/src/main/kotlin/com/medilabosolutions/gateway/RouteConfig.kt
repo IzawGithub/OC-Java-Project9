@@ -16,6 +16,7 @@ class RouteConfig {
         builder
             .routes()
             .route("auth") { it.path("/api/auth/**").uri("https://${ServiceHostname.AUTH}:8443") }
+            .route("consultation") { it.path("/api/consultation/**").uri("https://${ServiceHostname.CONSULTATION}:8443") }
             .route("user") { it.path("/api/user/**").uri("https://${ServiceHostname.USER}:8443") }
             .build()
 }

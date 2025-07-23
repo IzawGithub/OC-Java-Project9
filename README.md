@@ -40,6 +40,7 @@ The application is separated in multiple microservices, being:
 - PostgreSQL database
 - MongoDB database
 - [Authentication](./auth/README.md)
+- [Frontend](./frontend/README.md)
 - [Gateway](./gateway/README.md)
 - [Consultation REST controller](./nosql/README.md)
 - [User REST controller](./sql/README.md)

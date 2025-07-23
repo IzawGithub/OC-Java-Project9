@@ -22,6 +22,16 @@ cd ../assets/keys && \
   openssl req -new -x509 -nodes -newkey rsa:4096 -config rsa4096.cnf -keyout rsa4096.key -out rsa4096.cert -days 365
 ```
 
+## Testing
+
+### Coverage
+
+![Coverage](./assets/Coverage.png)
+
+### Report
+
+![Report](./assets/Report.png)
+
 [BasicAuth]: https://en.wikipedia.org/wiki/Basic_access_authentication
 [Code controller]: ./src/main/kotlin/com/medilabosolutions/controllers/TokenController.kt
 [Code UserDetailsService]: ./src/main/kotlin/com/medilabosolutions/service/UserDetailsService.kt

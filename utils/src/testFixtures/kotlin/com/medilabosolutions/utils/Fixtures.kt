@@ -3,6 +3,9 @@ package com.medilabosolutions.utils
 import kotlin.uuid.ExperimentalUuidApi
 import kotlin.uuid.Uuid
 
+val Base64String.Companion.FIXTURE: Base64String
+    get() = Base64String(String.FIXTURE)
+
 val Int.Companion.FIXTURE: Int
     get() = 1337
 

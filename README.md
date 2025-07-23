@@ -7,6 +7,7 @@ MediLabo Solutions enables the monitoring of patients to determine the risk and 
 - [MediLabo Solutions](#medilabo-solutions)
   - [Table of contents](#table-of-contents)
   - [Tech stack](#tech-stack)
+    - [Database](#database)
     - [Backend](#backend)
   - [Microservice](#microservice)
     - [Running the application](#running-the-application)
@@ -17,6 +18,11 @@ MediLabo Solutions enables the monitoring of patients to determine the risk and 
     - [Module specific](#module-specific)
 
 ## Tech stack
+
+### Database
+
+- [PostgreSQL](https://www.postgresql.org)>=17.5: SQL database.
+- [SQLx](https://github.com/launchbadge/sqlx)>=0.8.6: Simple SQL migration.
 
 ### Backend
 

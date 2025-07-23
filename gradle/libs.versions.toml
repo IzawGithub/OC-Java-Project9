@@ -8,6 +8,7 @@ kotlin = "2.2.0"
 # -- Custom --
 
 coroutines = "1.10.2"
+mongoDb = "5.5.1"
 spring = "4.0.0-M1"
 koTest = "5.9.1"
 koMapper = "5.4.0"
@@ -33,6 +34,12 @@ bouncyCastle = { module = "org.bouncycastle:bcprov-jdk18on", version = "1.78.1" 
 dotenv = { module = "io.github.cdimascio:dotenv-kotlin", version = "6.5.1" }
 
 # -- Database --
+
+## ---- NoSQL ----
+
+mongoDb = { module = "org.mongodb:mongodb-driver-kotlin-coroutine", version.ref = "mongoDb" }
+mongoDbKotlinX = { module = "org.mongodb:bson-kotlinx", version.ref = "mongoDb" }
+mongoDbTest = { module = "de.flapdoodle.embed:de.flapdoodle.embed.mongo", version = "4.20.1" }
 
 ## ---- SQL ----
 
@@ -110,6 +117,14 @@ crudTest = [
 gateway = [
     "kotlinReflection",
     "springStarterGateway",
+]
+
+noSql = [
+    "mongoDb",
+    "mongoDbKotlinX",
+]
+noSqlTest = [
+    "mongoDbTest",
 ]
 
 sql = [

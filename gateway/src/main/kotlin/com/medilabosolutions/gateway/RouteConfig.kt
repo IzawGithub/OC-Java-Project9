@@ -15,5 +15,6 @@ class RouteConfig {
     fun routesGateway(builder: RouteLocatorBuilder): RouteLocator =
         builder
             .routes()
+            .route("auth") { it.path("/api/auth/**").uri("https://${ServiceHostname.AUTH}:8443") }
             .build()
 }

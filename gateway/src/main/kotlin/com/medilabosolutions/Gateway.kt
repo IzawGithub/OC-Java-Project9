@@ -5,6 +5,7 @@ import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty
 import org.springframework.boot.runApplication
 
 object ServiceHostname {
+    const val AUTH = "service-auth"
 }
 
 @ConditionalOnProperty(Gateway.CONDITIONAL)

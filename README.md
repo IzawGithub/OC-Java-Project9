@@ -131,6 +131,9 @@ are.
 
 ### Module specific
 
+- [Auth](./auth/README.md)
+  - [Coverage](./auth/README.md#coverage)
+  - [Report](./auth/README.md#report)
 - [Models](./models/README.md)
   - [Coverage](./models/README.md#coverage)
   - [Report](./models/README.md#report)

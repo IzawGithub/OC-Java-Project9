@@ -1,0 +1,21 @@
+package com.medilabosolutions
+
+import org.springframework.boot.autoconfigure.SpringBootApplication
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty
+import org.springframework.boot.runApplication
+
+object ServiceHostname {
+}
+
+@ConditionalOnProperty(Gateway.CONDITIONAL)
+@SpringBootApplication
+internal class Gateway {
+    companion object {
+        const val CONDITIONAL = "com.medilabosolutions.Gateway"
+
+        @JvmStatic
+        fun main(args: Array<String>) {
+            runApplication<Gateway>()
+        }
+    }
+}

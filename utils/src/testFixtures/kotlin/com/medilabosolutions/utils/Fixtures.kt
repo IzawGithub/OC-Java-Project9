@@ -3,6 +3,9 @@ package com.medilabosolutions.utils
 import kotlin.uuid.ExperimentalUuidApi
 import kotlin.uuid.Uuid
 
+val Argon2.Companion.FIXTURE: Argon2
+    get() = Argon2(String.FIXTURE, String.FIXTURE)
+
 val Base64String.Companion.FIXTURE: Base64String
     get() = Base64String(String.FIXTURE)
 

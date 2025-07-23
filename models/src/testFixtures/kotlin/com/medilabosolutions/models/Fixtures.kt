@@ -9,6 +9,20 @@ import kotlinx.datetime.LocalDate
 import kotlin.uuid.ExperimentalUuidApi
 import kotlin.uuid.Uuid
 
+val Consultation.Companion.FIXTURE_JOHN_DOE: Consultation
+    get() =
+        {
+            val johnDoe = User.FIXTURE_JOHN_DOE
+
+            Consultation(
+                id = Uuid.FIXTURE,
+                user = johnDoe.intoConsultationUser(),
+                symptoms = setOf(Symptoms.Smoker),
+                notes = listOf("${johnDoe.surname} ${johnDoe.name} notes"),
+                timestamp = Instant.fromEpochMilliseconds(0),
+            )
+        }()
+
 val PhoneNumber.Companion.FIXTURE: PhoneNumber
     get() = PhoneNumber("111-222-1337")
 

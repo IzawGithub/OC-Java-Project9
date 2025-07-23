@@ -35,6 +35,10 @@ kotlinResult = { module = "com.michael-bull.kotlin-result:kotlin-result", versio
 log4j = { module = "org.apache.logging.log4j:log4j-api-kotlin", version = "1.5.0" }
 log4jTest = { module = "org.apache.logging.log4j:log4j-core-test", version = "2.24.3" }
 
+# -- Spring Boot --
+
+springStarterGateway = { module = "org.springframework.cloud:spring-cloud-starter-gateway-server-webflux", version = "5.0.0-M1" }
+
 # -- Testing --
 
 selfie = { module = "com.diffplug.selfie:selfie-runner-junit5", version = "2.5.3" }
@@ -56,6 +60,11 @@ kotlinxCoroutines = [
 kotlinxEcosystem = ["kotlinxDatetime", "kotlinxSerialization", "kotlinxCoroutinesCore"]
 
 koTest = ["koTestRunner", "koTestData", "koTestProperty", "koTestPropertyArbs"]
+
+gateway = [
+    "kotlinReflection",
+    "springStarterGateway",
+]
 
 [plugins]
 jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }

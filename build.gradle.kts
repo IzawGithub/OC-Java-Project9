@@ -18,11 +18,13 @@ subprojects {
 
     // -- Unneeded dep --
 
-    configurations.all {
-        exclude(group = "ch.qos.logback", module = "logback-classic")
-        exclude(group = "org.springframework.boot", module = "spring-boot-starter-logging")
-        exclude(group = "org.springframework.boot", module = "spring-boot-starter-json")
-        exclude(group = "org.springframework.boot", module = "spring-boot-starter-jackson")
+    if (project.name != "gateway") {
+        configurations.all {
+            exclude(group = "ch.qos.logback", module = "logback-classic")
+            exclude(group = "org.springframework.boot", module = "spring-boot-starter-logging")
+            exclude(group = "org.springframework.boot", module = "spring-boot-starter-json")
+            exclude(group = "org.springframework.boot", module = "spring-boot-starter-jackson")
+        }
     }
 
     // -- Format & linting --

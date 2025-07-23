@@ -88,6 +88,13 @@ authTest = [
     "springStarterTestMock",
 ]
 
+crud = []
+crudTest = [
+    "koTestSpring",
+    "springStarterTest",
+    "springStarterTestMock",
+]
+
 gateway = [
     "kotlinReflection",
     "springStarterGateway",

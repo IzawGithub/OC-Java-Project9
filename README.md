@@ -43,6 +43,7 @@ The application is separated in multiple microservices, being:
 - [Gateway](./gateway/README.md)
 - [Consultation REST controller](./nosql/README.md)
 - [User REST controller](./sql/README.md)
+- [Symptom REST controller](./symptom/README.md)
 
 ### Running the application
 

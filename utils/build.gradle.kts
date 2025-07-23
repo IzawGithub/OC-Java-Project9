@@ -8,6 +8,10 @@ dependencies {
 
     api(libs.bundles.kotlinxEcosystem)
 
+    // -- Logging --
+
+    api(libs.log4j)
+
     // -- Testing --
 
     // ---- Fixtures ----

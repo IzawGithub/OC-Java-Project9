@@ -22,6 +22,9 @@ MediLabo Solutions enables the monitoring of patients to determine the risk and 
 
 - [Gradle](https://gradle.org)>=9.0.0: Build tool.
 - [Kotlin](https://kotlinlang.org)>=2.2.0: Modern JVM language.
+- [Spring Boot](https://spring.io/projects/spring-boot)>=4.0.0: Configure a
+  Spring project.
+
 
 ## Microservice
 

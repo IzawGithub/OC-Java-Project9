@@ -32,6 +32,15 @@ The application is separated in multiple microservices, being:
 
 ### Running the application
 
+Run:
+
+```sh
+cp .env.CHANGEME .env
+```
+
+Then edit the new `.env` file created and replace all variables that have a
+default `CHANGEME!` value.
+
 The application, being microservices, require an orchestration tool, like an
 [OCI compliant container engine](https://en.wikipedia.org/wiki/Open_Container_Initiative)
 that supports the [compose specification](https://compose-spec.io).

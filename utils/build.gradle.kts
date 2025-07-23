@@ -4,6 +4,10 @@ plugins {
 }
 
 dependencies {
+    // -- Kotlin specific --
+
+    api(libs.bundles.kotlinxEcosystem)
+
     // -- Testing --
 
     // ---- Fixtures ----

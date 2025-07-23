@@ -6,6 +6,7 @@ plugins {
 dependencies {
     implementation(project(":auth"))
     implementation(project(":crud"))
+    implementation(project(":frontend"))
     implementation(project(":models"))
     implementation(project(":nosql"))
     implementation(project(":sql"))

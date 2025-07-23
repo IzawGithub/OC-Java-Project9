@@ -9,6 +9,7 @@ MediLabo Solutions enables the monitoring of patients to determine the risk and 
   - [Tech stack](#tech-stack)
     - [Database](#database)
     - [Backend](#backend)
+    - [Frontend](#frontend)
   - [Microservice](#microservice)
     - [Running the application](#running-the-application)
   - [Green code](#green-code)
@@ -32,6 +33,12 @@ MediLabo Solutions enables the monitoring of patients to determine the risk and 
 - [Spring Boot](https://spring.io/projects/spring-boot)>=4.0.0: Configure a
   Spring project.
 
+### Frontend
+
+- [KotlinX HTML](https://github.com/Kotlin/kotlinx.html)>=0.12.0: HTML DSL for
+  Kotlin.
+- [TailwindCSS](https://tailwindcss.com/)>=4.1.11: CSS framework.
+- [DaisyUI](https://daisyui.com/)>=5.0.50: CSS component library.
 
 ## Microservice
 

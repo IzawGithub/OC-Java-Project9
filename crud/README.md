@@ -2,6 +2,43 @@
 
 This module store the interface needed to create generics [CRUD] controllers.
 
+To create a controller, one need:
+
+- A [IModel][Code IModel], which is the object that is going to be stored,
+- A [Repository][Code Repository], which are the operation that can be done on
+  a model, using...
+- A [IDatabase][Code IDatabase], which are a group of CRUD operation that are
+  user defined on a generic `DB`, which can be any database like class.
+
+Doing HTTPS operation on a controller can be done by creating a
+[client][Code Client].
+
+## Controllers
+
+There are multiple controllers available defined.
+They are not enabled by default, and need to be configured.
+
+Only a single controller can be enabled per executable.
+They can be enabled by adding, to the `application.properties` file:
+
+```properties
+com.medilabosolutions.controllers.NameController=enabled  # Or any value
+```
+
+The available controllers are:
+
+- [ConsultationController][Code ConsultationController],
+- [UserController][Code UserController],
+
+## Clients
+
+HTTPS clients can also be configured:
+
+```properties
+com.medilabosolutions.services.clients.name.hostname=host
+com.medilabosolutions.services.clients.name.port=port
+```
+
 ## Repositories
 
 Repositories share a common, base class [Repository][Code Repository].
@@ -35,4 +72,9 @@ first place.
 Adding a service class would only add boilerplate code, and [the best code is no code at all](https://blog.codinghorror.com/the-best-code-is-no-code-at-all/).
 
 [CRUD]: https://en.wikipedia.org/wiki/Create,_read,_update_and_delete
+[Code ConsultationController]: ./src/main/kotlin/com/medilabosolutions/controllers/ConsultationController.kt
+[Code UserController]: ./src/main/kotlin/com/medilabosolutions/controllers/UserController.kt
+[Code Client]: ./src/main/kotlin/com/medilabosolutions/services/clients/Client.kt
+[Code IDatabase]: ./src/main/kotlin/com/medilabosolutions/databases/IDatabase.kt
+[Code IModel]: ../models/src/main/kotlin/com/medilabosolutions/models/IModel.kt
 [Code Repository]: ./src/main/kotlin/com/medilabosolutions/repositories/Repository.kt

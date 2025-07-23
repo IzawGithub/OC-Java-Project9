@@ -25,6 +25,10 @@ MediLabo Solutions enables the monitoring of patients to determine the risk and 
 
 ## Microservice
 
+The application is separated in multiple microservices, being:
+
+- [Gateway](./gateway/README.md)
+
 ### Running the application
 
 The application, being microservices, require an orchestration tool, like an

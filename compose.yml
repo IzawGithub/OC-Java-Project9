@@ -8,6 +8,12 @@ services:
             - "POSTGRES_DB=${DB_NAME}"
             - "POSTGRES_USER=${DB_USER}"
             - "POSTGRES_PASSWORD=${DB_PASSWORD}"
+    mongodb:
+        image: "docker.io/mongo:8.0.12"
+        environment:
+            - "MONGO_INITDB_DATABASE=${DB_NAME}"
+            - "MONGO_INITDB_ROOT_USERNAME=${DB_USER}"
+            - "MONGO_INITDB_ROOT_PASSWORD=${DB_PASSWORD}"
 
     service-auth:
         image: "kotlin-service"
@@ -15,6 +21,9 @@ services:
             context: "."
             dockerfile: "./docker/Dockerfile.service"
         entrypoint: "./gradlew :auth:bootRun --no-daemon"
+    service-consultation:
+        image: "kotlin-service"
+        entrypoint: "./gradlew :nosql:bootRun --no-daemon"
     service-gateway:
         image: "kotlin-service"
         ports:

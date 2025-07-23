@@ -50,6 +50,10 @@ koMapperStarterR2DBC = { module = "org.komapper:komapper-starter-r2dbc", version
 postgresql = { module = "org.komapper:komapper-dialect-postgresql-r2dbc", version.ref = "koMapper" }
 h2 = { module = "org.komapper:komapper-dialect-h2-r2dbc", version.ref = "koMapper" }
 
+# -- Frontend --
+
+kotlinxHtml = { module = "org.jetbrains.kotlinx:kotlinx-html-jvm", version = "0.12.0" }
+
 # -- Functional programming --
 
 kotlinResult = { module = "com.michael-bull.kotlin-result:kotlin-result", version = "2.0.1" }
@@ -112,6 +116,10 @@ crudTest = [
     "koTestSpring",
     "springStarterTest",
     "springStarterTestMock",
+]
+
+frontend = [
+    "kotlinxHtml",
 ]
 
 gateway = [

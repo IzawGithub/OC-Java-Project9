@@ -10,6 +10,7 @@ kotlin = "2.2.0"
 coroutines = "1.10.2"
 spring = "4.0.0-M1"
 koTest = "5.9.1"
+koMapper = "5.4.0"
 
 [libraries]
 kotlinReflection = { module = "org.jetbrains.kotlin:kotlin-reflect", version.ref = "kotlin" }
@@ -30,6 +31,17 @@ bouncyCastle = { module = "org.bouncycastle:bcprov-jdk18on", version = "1.78.1" 
 # -- Configuration --
 
 dotenv = { module = "io.github.cdimascio:dotenv-kotlin", version = "6.5.1" }
+
+# -- Database --
+
+## ---- SQL ----
+
+koMapperPlatform = { module = "org.komapper:komapper-platform", version.ref = "koMapper" }
+koMapperProcessor = { module = "org.komapper:komapper-processor", version.ref = "koMapper" }
+koMapperTransactionR2DBC = { module = "org.komapper:komapper-tx-r2dbc", version.ref = "koMapper" }
+koMapperStarterR2DBC = { module = "org.komapper:komapper-starter-r2dbc", version.ref = "koMapper" }
+postgresql = { module = "org.komapper:komapper-dialect-postgresql-r2dbc", version.ref = "koMapper" }
+h2 = { module = "org.komapper:komapper-dialect-h2-r2dbc", version.ref = "koMapper" }
 
 # -- Functional programming --
 
@@ -100,8 +112,19 @@ gateway = [
     "springStarterGateway",
 ]
 
+sql = [
+    "koMapperTransactionR2DBC",
+    "koMapperStarterR2DBC",
+    "postgresql",
+]
+sqlTest = [
+    "h2",
+    "koMapperTransactionR2DBC",
+]
+
 [plugins]
 jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version = "2.2.0-2.0.2" }
 serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 springCompiler = { id = "org.jetbrains.kotlin.plugin.spring", version.ref = "kotlin" }
 springBoot = { id = "org.springframework.boot", version.ref = "spring" }

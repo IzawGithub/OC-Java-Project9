@@ -5,6 +5,7 @@ plugins {
 
 dependencies {
     implementation(project(":auth"))
+    implementation(project(":crud"))
     implementation(project(":models"))
     implementation(project(":utils"))
 }

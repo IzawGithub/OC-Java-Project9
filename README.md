@@ -36,8 +36,10 @@ MediLabo Solutions enables the monitoring of patients to determine the risk and 
 
 The application is separated in multiple microservices, being:
 
+- PostgreSQL database
 - [Authentication](./auth/README.md)
 - [Gateway](./gateway/README.md)
+- [User REST controller](./sql/README.md)
 
 ### Running the application
 

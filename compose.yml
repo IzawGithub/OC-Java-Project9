@@ -24,6 +24,9 @@ services:
     service-consultation:
         image: "kotlin-service"
         entrypoint: "./gradlew :nosql:bootRun --no-daemon"
+    service-frontend:
+        image: "kotlin-service"
+        entrypoint: "./gradlew :frontend:bootRun --no-daemon"
     service-gateway:
         image: "kotlin-service"
         ports:

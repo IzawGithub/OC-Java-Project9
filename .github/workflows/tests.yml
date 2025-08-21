@@ -1,0 +1,37 @@
+name: "Tests"
+
+on:
+  pull_request:
+    branches: [ "main" ]
+permissions:
+  actions: read
+  checks: write
+  contents: read
+
+jobs:
+  build:
+    runs-on: "ubuntu-latest"
+
+    steps:
+      - uses: "actions/checkout@v5"
+      - name: "Set up JDK 24"
+        uses: "actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165" # v5.0.0
+        with:
+          java-version: "24"
+          distribution: "temurin"
+          cache: "gradle"
+
+      - name: "Create .env file"
+        run: "cp .env.CHANGEME .env"
+
+      - name: "Run tests"
+        run: "./gradlew :aggregate:test"
+
+      - name: "Publish test report"
+        uses: "dorny/test-reporter@dc3a92680fcc15842eef52e8c4606ea7ce6bd3f3" # v2.1.1
+        if: "${{ !cancelled() }}"
+        with:
+          name: "Tests report"
+          path: "${{ github.workspace }}/**/build/test-results/test/TEST-*.xml"
+          fail-on-error: false
+          reporter: "java-junit"

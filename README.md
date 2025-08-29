@@ -2,6 +2,8 @@
 
 MediLabo Solutions enables the monitoring of patients to determine the risk and first sign of multiple disease.
 
+![Coverage](./assets/Preview.png)
+
 ## Table of contents
 
 - [MediLabo Solutions](#medilabo-solutions)

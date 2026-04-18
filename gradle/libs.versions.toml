@@ -27,7 +27,7 @@ kotlinxCoroutinesReactor = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-
 
 # -- Argon2 --
 
-bouncyCastle = { module = "org.bouncycastle:bcprov-jdk18on", version = "1.78.1" }
+bouncyCastle = { module = "org.bouncycastle:bcprov-jdk18on", version = "1.84" }
 
 # -- Configuration --
 
